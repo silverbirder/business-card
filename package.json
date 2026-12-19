@@ -52,6 +52,7 @@
   "overrides": {
     "postcss": "$postcss",
     "tar": "8.1.10",
-    "zod": "$zod"
+    "zod": "$zod",
+    "minimatch@>=7": "11.0.19"
   }
 }
